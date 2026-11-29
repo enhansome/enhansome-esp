@@ -16,10 +16,10 @@
             "language": "C",
             "license": "NOASSERTION",
             "last_commit": "2026-11-27T08:57:26Z",
-            "open_issues": 1600,
+            "open_issues": 1599,
             "owner": "micropython",
             "repo": "micropython",
-            "stars": 22243,
+            "stars": 22246,
             "topics": [
               "embedded",
               "microcontroller",
@@ -42,7 +42,7 @@
             "language": "C",
             "license": "Apache-2.0",
             "last_commit": "2026-11-25T10:17:56Z",
-            "open_issues": 460,
+            "open_issues": 462,
             "owner": "RT-Thread",
             "repo": "rt-thread",
             "stars": 12374,
@@ -80,7 +80,7 @@
             "open_issues": 119,
             "owner": "nodemcu",
             "repo": "nodemcu-firmware",
-            "stars": 7962,
+            "stars": 7963,
             "topics": [
               "esp32",
               "esp8266",
@@ -110,7 +110,7 @@
             "open_issues": 97,
             "owner": "cesanta",
             "repo": "mongoose-os",
-            "stars": 2670,
+            "stars": 2671,
             "topics": [
               "aws",
               "aws-iot",
@@ -137,7 +137,7 @@
             "id": 34058391,
             "language": "C",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-05T13:57:31Z",
+            "last_commit": "2026-11-29T07:23:05Z",
             "open_issues": 7,
             "owner": "luc-github",
             "repo": "ESP3D",
@@ -238,11 +238,11 @@
             "id": 70127218,
             "language": "C++",
             "license": "LGPL-2.1",
-            "last_commit": "2026-11-28T00:44:09Z",
-            "open_issues": 71,
+            "last_commit": "2026-11-29T09:59:47Z",
+            "open_issues": 75,
             "owner": "espressif",
             "repo": "arduino-esp32",
-            "stars": 17819,
+            "stars": 17823,
             "topics": [
               "arduino",
               "esp-idf",
@@ -264,10 +264,10 @@
             "language": "C++",
             "license": "LGPL-2.1",
             "last_commit": "2026-11-18T23:01:29Z",
-            "open_issues": 411,
+            "open_issues": 410,
             "owner": "esp8266",
             "repo": "Arduino",
-            "stars": 16731,
+            "stars": 16730,
             "topics": []
           },
           "first_seen": "2026-08-28T14:17:41.515Z"
@@ -285,10 +285,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-09T10:22:57Z",
-            "open_issues": 290,
+            "open_issues": 291,
             "owner": "platformio",
             "repo": "platformio-core",
-            "stars": 9639,
+            "stars": 9643,
             "topics": [
               "arduino",
               "arm",
@@ -330,7 +330,7 @@
             "open_issues": 21,
             "owner": "espressif",
             "repo": "esptool",
-            "stars": 6577,
+            "stars": 6579,
             "topics": []
           },
           "first_seen": "2026-08-28T14:17:41.515Z"
@@ -351,7 +351,7 @@
             "open_issues": 215,
             "owner": "ct-Open-Source",
             "repo": "tuya-convert",
-            "stars": 5104,
+            "stars": 5105,
             "topics": [
               "35c3",
               "esp8266",
@@ -544,11 +544,11 @@
                 "id": 68460326,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T00:53:00Z",
-                "open_issues": 51,
+                "last_commit": "2026-11-28T14:24:06Z",
+                "open_issues": 52,
                 "owner": "1technophile",
                 "repo": "OpenMQTTGateway",
-                "stars": 4129,
+                "stars": 4131,
                 "topics": [
                   "arduino",
                   "arduino-uno",
@@ -586,10 +586,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-19T12:22:33Z",
-                "open_issues": 408,
+                "open_issues": 409,
                 "owner": "letscontrolit",
                 "repo": "ESPEasy",
-                "stars": 3629,
+                "stars": 3628,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:17:41.515Z"
@@ -646,7 +646,7 @@
                 "open_issues": 29,
                 "owner": "sieren",
                 "repo": "Homepoint",
-                "stars": 665,
+                "stars": 664,
                 "topics": [
                   "automation",
                   "esp-idf",
@@ -815,7 +815,7 @@
                 "open_issues": 99,
                 "owner": "SpacehuhnTech",
                 "repo": "esp8266_deauther",
-                "stars": 15140,
+                "stars": 15141,
                 "topics": [
                   "arduino",
                   "attack",
@@ -847,7 +847,7 @@
                 "open_issues": 204,
                 "owner": "justcallmekoko",
                 "repo": "ESP32Marauder",
-                "stars": 13262,
+                "stars": 13273,
                 "topics": [
                   "arduino",
                   "beacon",
@@ -889,7 +889,7 @@
                 "open_issues": 21,
                 "owner": "SpacehuhnTech",
                 "repo": "WiFiDuck",
-                "stars": 3349,
+                "stars": 3350,
                 "topics": [
                   "arduino",
                   "esp8266",
@@ -1027,7 +1027,7 @@
                 "open_issues": 1,
                 "owner": "tobozo",
                 "repo": "ESP32-BLECollector",
-                "stars": 373,
+                "stars": 374,
                 "topics": [
                   "arduino",
                   "ble",
@@ -1204,7 +1204,7 @@
                 "open_issues": 4,
                 "owner": "biologist79",
                 "repo": "ESPuino",
-                "stars": 446,
+                "stars": 447,
                 "topics": [
                   "arduino",
                   "esp32",
@@ -1407,7 +1407,7 @@
                 "id": 48141669,
                 "language": "C",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T17:58:40Z",
+                "last_commit": "2026-11-28T16:20:00Z",
                 "open_issues": 0,
                 "owner": "lyusupov",
                 "repo": "SoftRF",
@@ -1557,7 +1557,7 @@
                 "open_issues": 32,
                 "owner": "probonopd",
                 "repo": "WirelessPrinting",
-                "stars": 386,
+                "stars": 387,
                 "topics": [
                   "3d-printing",
                   "arduino",
@@ -1640,7 +1640,7 @@
             "open_issues": 22,
             "owner": "wasm3",
             "repo": "wasm3",
-            "stars": 8099,
+            "stars": 8100,
             "topics": [
               "containers",
               "cosmopolitan",
@@ -1675,7 +1675,7 @@
             "open_issues": 115,
             "owner": "crankyoldgit",
             "repo": "IRremoteESP8266",
-            "stars": 3677,
+            "stars": 3680,
             "topics": [
               "940nm",
               "airconditioners",
@@ -1743,6 +1743,35 @@
         },
         {
           "node_type": "item",
+          "title": "HomeSpan",
+          "description": "A robust and extremely easy-to-use Arduino library for creating your own ESP32-based HomeKit devices.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "HomeKit Library for the Arduino-ESP32",
+            "homepage": null,
+            "id": 280864388,
+            "language": "C++",
+            "license": "MIT",
+            "last_commit": "2026-11-29T02:26:18Z",
+            "open_issues": 13,
+            "owner": "HomeSpan",
+            "repo": "HomeSpan",
+            "stars": 2234,
+            "topics": [
+              "arduino-ide",
+              "arduino-library",
+              "esp32",
+              "home-automation",
+              "homekit",
+              "homekit-server",
+              "homespan"
+            ]
+          },
+          "first_seen": "2026-08-28T14:17:41.515Z"
+        },
+        {
+          "node_type": "item",
           "title": "TinyGSM",
           "description": "A quick and simple Arduino library for interaction with GSM modules which can also control the 8266 through AT commands.",
           "children": [],
@@ -1757,7 +1786,7 @@
             "open_issues": 354,
             "owner": "vshymanskyy",
             "repo": "TinyGSM",
-            "stars": 2231,
+            "stars": 2232,
             "topics": [
               "a6",
               "a7",
@@ -1784,35 +1813,6 @@
         },
         {
           "node_type": "item",
-          "title": "HomeSpan",
-          "description": "A robust and extremely easy-to-use Arduino library for creating your own ESP32-based HomeKit devices.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "HomeKit Library for the Arduino-ESP32",
-            "homepage": null,
-            "id": 280864388,
-            "language": "C++",
-            "license": "MIT",
-            "last_commit": "2026-11-27T17:53:29Z",
-            "open_issues": 13,
-            "owner": "HomeSpan",
-            "repo": "HomeSpan",
-            "stars": 2230,
-            "topics": [
-              "arduino-ide",
-              "arduino-library",
-              "esp32",
-              "home-automation",
-              "homekit",
-              "homekit-server",
-              "homespan"
-            ]
-          },
-          "first_seen": "2026-08-28T14:17:41.515Z"
-        },
-        {
-          "node_type": "item",
           "title": "LedFx",
           "description": "A library for using audio input to create realtime light shows. LedFx can control multiple devices and works great with cheap ESP8266 nodes.",
           "children": [],
@@ -1827,7 +1827,7 @@
             "open_issues": 99,
             "owner": "LedFx",
             "repo": "LedFx",
-            "stars": 2114,
+            "stars": 2115,
             "topics": [
               "audio-processing",
               "e131",
@@ -1860,7 +1860,7 @@
             "open_issues": 195,
             "owner": "cesanta",
             "repo": "mjs",
-            "stars": 2070,
+            "stars": 2071,
             "topics": [
               "embedded",
               "esp32",
@@ -1885,7 +1885,7 @@
             "language": "C++",
             "license": "GPL-3.0",
             "last_commit": "2026-11-27T13:50:29Z",
-            "open_issues": 12,
+            "open_issues": 13,
             "owner": "schreibfaul1",
             "repo": "ESP32-audioI2S",
             "stars": 1736,
@@ -2186,7 +2186,7 @@
             "open_issues": 65,
             "owner": "loboris",
             "repo": "ESP32_TFT_library",
-            "stars": 662,
+            "stars": 663,
             "topics": [
               "demo",
               "display",
@@ -2656,7 +2656,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T10:14:42.534Z",
+    "last_updated": "2026-11-29T10:13:07.621Z",
     "original_repository_info": {
       "archived": false,
       "description": "📶 A curated list of awesome ESP8266/32 projects and code",
@@ -2668,7 +2668,7 @@
       "open_issues": 45,
       "owner": "agucova",
       "repo": "awesome-esp",
-      "stars": 2836,
+      "stars": 2840,
       "topics": [
         "arduino",
         "awesome",
