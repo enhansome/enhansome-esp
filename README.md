@@ -25,9 +25,9 @@ A curated list of awesome ESP8266/32 projects and code.
 
 ## Firmware
 
-* [MicroPython](https://github.com/micropython/micropython/) ⭐ 22,250 | 🐛 1,609 | 🌐 C | 📅 2026-11-27 - An implemention of Python3 for the ESP8266 and 32.
-* [RT-Thread](https://github.com/RT-Thread/rt-thread) ⭐ 12,379 | 🐛 464 | 🌐 C | 📅 2026-12-01 - Chinese open source firmware available for the ESP32.
-* [NodeMCU](https://github.com/nodemcu/nodemcu-firmware) ⭐ 7,963 | 🐛 119 | 🌐 C | 📅 2026-11-22 - An eLua-based firmware for the ESP8266.
+* [MicroPython](https://github.com/micropython/micropython/) ⭐ 22,252 | 🐛 1,610 | 🌐 C | 📅 2026-12-02 - An implemention of Python3 for the ESP8266 and 32.
+* [RT-Thread](https://github.com/RT-Thread/rt-thread) ⭐ 12,382 | 🐛 471 | 🌐 C | 📅 2026-12-01 - Chinese open source firmware available for the ESP32.
+* [NodeMCU](https://github.com/nodemcu/nodemcu-firmware) ⭐ 7,965 | 🐛 119 | 🌐 C | 📅 2026-11-22 - An eLua-based firmware for the ESP8266.
 * [MongooseOS](https://github.com/cesanta/mongoose-os) ⭐ 2,670 | 🐛 97 | 🌐 C | 📅 2026-11-30 - An IoT specific firmware, with both C and JS. Available for the ESP32/8266.
 * [ESP3D](https://github.com/luc-github/ESP3D) ⭐ 2,015 | 🐛 7 | 🌐 C | 📅 2026-12-01 - An experimental firmware for 3D Printers, both the ESP32 and 8266.
 * [Sming Framework](https://github.com/SmingHub/Sming) ⭐ 1,572 | 🐛 85 | 🌐 C++ | 📅 2026-11-30 - Superb C/C++ IoT Framework with support for ESP8266 and ESP32.
@@ -38,15 +38,15 @@ A curated list of awesome ESP8266/32 projects and code.
 
 ## Tools
 
-* [Arduino Core/32](https://github.com/espressif/arduino-esp32) ⭐ 17,838 | 🐛 80 | 🌐 C++ | 📅 2026-12-01 - The other Arduino core for the ESP32.
-* [Arduino Core/8266](https://github.com/esp8266/arduino) ⭐ 16,731 | 🐛 410 | 🌐 C++ | 📅 2026-11-18 - The Arduino core for the ESP8266.
-* [PlatformIO](https://github.com/platformio/platformio-core) ⭐ 9,647 | 🐛 291 | 🌐 Python | 📅 2026-11-09 - Cross Platform IDE and Debugger that supports both the ESP32 and ESP8266.
-* [ESPTool](https://github.com/espressif/esptool) ⭐ 6,583 | 🐛 20 | 🌐 Python | 📅 2026-12-01 - Espressif's command line tool for bootloader comms in both ESP's.
-* [Tuya-Convert](https://github.com/ct-Open-Source/tuya-convert) ⭐ 5,106 | 🐛 215 | 🌐 Python | 📅 2024-09-06 - A Wi-Fi firmware flasher ESP8266 that has been pre-loaded with Tuya firmware.
+* [Arduino Core/32](https://github.com/espressif/arduino-esp32) ⭐ 17,843 | 🐛 76 | 🌐 C++ | 📅 2026-12-02 - The other Arduino core for the ESP32.
+* [Arduino Core/8266](https://github.com/esp8266/arduino) ⭐ 16,732 | 🐛 412 | 🌐 C++ | 📅 2026-11-18 - The Arduino core for the ESP8266.
+* [PlatformIO](https://github.com/platformio/platformio-core) ⭐ 9,649 | 🐛 291 | 🌐 Python | 📅 2026-11-09 - Cross Platform IDE and Debugger that supports both the ESP32 and ESP8266.
+* [ESPTool](https://github.com/espressif/esptool) ⭐ 6,584 | 🐛 20 | 🌐 Python | 📅 2026-12-01 - Espressif's command line tool for bootloader comms in both ESP's.
+* [Tuya-Convert](https://github.com/ct-Open-Source/tuya-convert) ⭐ 5,107 | 🐛 215 | 🌐 Python | 📅 2024-09-06 - A Wi-Fi firmware flasher ESP8266 that has been pre-loaded with Tuya firmware.
 * [NodeMCU Flasher](https://github.com/nodemcu/nodemcu-flasher) ⭐ 2,222 | 🐛 46 | 🌐 Pascal | 📅 2017-08-08 - The official flashing tool for the NodeMCU OS.
 * [ESP-Open-SDK](https://github.com/pfalcon/esp-open-sdk) ⭐ 1,987 | 🐛 139 | 🌐 Makefile | 📅 2022-01-12 - An open SDK for the ESP8266.
-* [Tasmotizer](https://github.com/tasmota/tasmotizer) ⭐ 1,542 | 🐛 38 | 🌐 Python | 📅 2024-01-30 - A graphical flashing tool for Tasmota firmware. Can manage Wi-Fi & MQTT settings, modules & templates.
-* [LuaNode](https://github.com/Nicholas3388/LuaNode) ⭐ 1,346 | 🐛 36 | 🌐 C | 📅 2024-05-30 - A lua-only SDK for 32/8266.
+* [Tasmotizer](https://github.com/tasmota/tasmotizer) ⭐ 1,541 | 🐛 38 | 🌐 Python | 📅 2024-01-30 - A graphical flashing tool for Tasmota firmware. Can manage Wi-Fi & MQTT settings, modules & templates.
+* [LuaNode](https://github.com/Nicholas3388/LuaNode) ⭐ 1,345 | 🐛 36 | 🌐 C | 📅 2024-05-30 - A lua-only SDK for 32/8266.
 * [Arduino FS Plugin](https://github.com/esp8266/arduino-esp8266fs-plugin) ⭐ 735 | 🐛 58 | 🌐 Java | 📅 2022-11-30 - An Arduino plugin for filesystem uploads in the 8266.
 * [ESPTool-ck](https://github.com/igrr/esptool-ck) ⭐ 371 | 🐛 41 | 🌐 C | 📅 2020-12-21 - A CLI tool for flashing in the ESP8266.
 * [ESPTool-gui](https://github.com/Rodmg/esptool-gui) ⭐ 205 | 🐛 0 | 🌐 C++ | 📅 2022-09-19 - A flashing GUI tool based on ESPTool-ck.
@@ -56,10 +56,10 @@ A curated list of awesome ESP8266/32 projects and code.
 
 ### Smart Home and IoT
 
-* [OpenMQTTGateway](https://github.com/1technophile/OpenMQTTGateway) ⭐ 4,134 | 🐛 45 | 🌐 C++ | 📅 2026-11-30 - An implementation of a multiprotocol MQTT gateway for both ESP's among other devices.
+* [OpenMQTTGateway](https://github.com/1technophile/OpenMQTTGateway) ⭐ 4,135 | 🐛 46 | 🌐 C++ | 📅 2026-11-30 - An implementation of a multiprotocol MQTT gateway for both ESP's among other devices.
 * [ESPEasy](https://github.com/letscontrolit/ESPEasy) ⭐ 3,630 | 🐛 410 | 🌐 C++ | 📅 2026-11-30 - Easily turn ESP modules into multifunction sensor devices for home automation systems.
 * [Sonoff-Homekit](https://github.com/Gruppio/Sonoff-Homekit) ⭐ 1,004 | 🐛 2 | 🌐 C | 📅 2025-04-16 - An alternative firmware for Sonoff devices (and other 8266 devices) which allows control through Apple's Homekit.
-* [HomePoint](https://github.com/sieren/Homepoint) ⭐ 663 | 🐛 29 | 🌐 C | 📅 2022-08-04 - Control MQTT/HomeKit smart home devices from an ESP32-powered screen.
+* [HomePoint](https://github.com/sieren/Homepoint) ⭐ 662 | 🐛 29 | 🌐 C | 📅 2022-08-04 - Control MQTT/HomeKit smart home devices from an ESP32-powered screen.
 * [SuperGreenOS](https://github.com/supergreenlab/SuperGreenOS) ⭐ 222 | 🐛 0 | 🌐 C | 📅 2024-06-05 - A full-featured home farming automation software for the ESP32.
 * [EPaperWeatherDisplay](https://github.com/henri98/esp32-e-paper-weatherdisplay) ⭐ 170 | 🐛 0 | 🌐 C | 📅 2020-10-31 - A very cute e-ink weather display using the ESP32.
 * [CanAirIO](https://github.com/kike-canaries/canairio_firmware#canairio-firmware) ⭐ 128 | 🐛 30 | 🌐 C++ | 📅 2026-10-24 - Citizen science project that uses mobile and fixed stations to measure air quality with ESP32 and smartphones.
@@ -70,8 +70,8 @@ A curated list of awesome ESP8266/32 projects and code.
 
 ### InfoSec
 
-* [ESP8266 Deauther](https://github.com/spacehuhn/esp8266_deauther) ⭐ 15,145 | 🐛 99 | 🌐 C | 📅 2024-08-14 - A very cool pseudojammer (deauther) of Wifi networks that uses the ESP8266.
-* [ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder) ⭐ 13,300 | 🐛 204 | 🌐 C++ | 📅 2026-12-01 - An integrated suite of offensive and defensive tools for WiFi and Bluetooth.
+* [ESP8266 Deauther](https://github.com/spacehuhn/esp8266_deauther) ⭐ 15,144 | 🐛 99 | 🌐 C | 📅 2024-08-14 - A very cool pseudojammer (deauther) of Wifi networks that uses the ESP8266.
+* [ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder) ⭐ 13,316 | 🐛 203 | 🌐 C++ | 📅 2026-12-02 - An integrated suite of offensive and defensive tools for WiFi and Bluetooth.
 * [WiFiDuck](https://github.com/spacehuhn/WiFiDuck) ⭐ 3,349 | 🐛 21 | 🌐 C++ | 📅 2026-11-24 - A wireless-enabled keystroke injector, analogous, but even more awesome than the Rubber Ducky.
 * [ESP8266 Beacon Spam](https://github.com/spacehuhn/esp8266_beaconSpam) ⭐ 1,396 | 🐛 25 | 🌐 C++ | 📅 2024-08-08 - Want to confuse people? This device creates hundreds of fake WiFi networks.
 * [DeauthDetector](https://github.com/spacehuhn/DeauthDetector) ⭐ 993 | 🐛 20 | 🌐 C++ | 📅 2023-08-28 - A small device that shines a light if it detects a WiFi deauth attack. Made by the same guy as the last six projects.
@@ -87,13 +87,13 @@ A curated list of awesome ESP8266/32 projects and code.
 
 ### LoRa
 
-* [ESP32-Paxcounter](https://github.com/cyberman54/ESP32-Paxcounter#esp32-paxcounter) ⭐ 2,133 | 🐛 19 | 🌐 C++ | 📅 2026-11-08 - Wifi & Bluetooth driven, LoRaWAN enabled, battery powered mini Paxcounter built on cheap ESP32 LoRa IoT boards.
+* [ESP32-Paxcounter](https://github.com/cyberman54/ESP32-Paxcounter#esp32-paxcounter) ⭐ 2,134 | 🐛 19 | 🌐 C++ | 📅 2026-11-08 - Wifi & Bluetooth driven, LoRaWAN enabled, battery powered mini Paxcounter built on cheap ESP32 LoRa IoT boards.
 * [Meshtastic](https://www.meshtastic.org/) - ESP32 LoRA boards as secure, long battery life, mesh GPS communicators.
 * [Disaster Radio](https://disaster.radio/) - A disaster-resilient communications network powered by the sun.
 
 ### Music and Audio
 
-* [Squeezelite-esp32](https://github.com/sle118/squeezelite-esp32) ⭐ 2,276 | 🐛 80 | 🌐 C | 📅 2026-10-15 - Streaming audio receiver with multi-room sync, AirPlay, Bluetooth, hardware buttons, display and more.
+* [Squeezelite-esp32](https://github.com/sle118/squeezelite-esp32) ⭐ 2,278 | 🐛 80 | 🌐 C | 📅 2026-10-15 - Streaming audio receiver with multi-room sync, AirPlay, Bluetooth, hardware buttons, display and more.
 * [ESP32-Radio](https://github.com/Edzelf/ESP32-Radio) ⭐ 1,083 | 🐛 343 | 🌐 C++ | 📅 2024-10-21 - Internet radio based on ESP32, VS1053 and a TFT screen.
 * [PedalinoMini](https://github.com/alf45tar/PedalinoMini) ⭐ 628 | 🐛 37 | 🌐 Python | 📅 2026-11-07 - A wireless MIDI pedal controller for guitarists, built with the ESP32.
 * [ESPuino](https://github.com/biologist79/ESPuino) ⭐ 448 | 🐛 4 | 🌐 C++ | 📅 2026-11-29 - RFID-controlled music player powered by ESP32.
@@ -110,36 +110,36 @@ A curated list of awesome ESP8266/32 projects and code.
 
 ### Others
 
-* [DroneBridge](https://github.com/DroneBridge/ESP32) ⭐ 1,155 | 🐛 7 | 🌐 C | 📅 2026-10-26 - An implementation of DroneBridge, a signal link for drones and UAV's on the ESP32.
-* [SoftRF](https://github.com/lyusupov/SoftRF) ⭐ 1,043 | 🐛 0 | 🌐 C | 📅 2026-12-01 - A DIY aviation proximity awareness system that can be used in UAV projects.
+* [DroneBridge](https://github.com/DroneBridge/ESP32) ⭐ 1,157 | 🐛 7 | 🌐 C | 📅 2026-10-26 - An implementation of DroneBridge, a signal link for drones and UAV's on the ESP32.
+* [SoftRF](https://github.com/lyusupov/SoftRF) ⭐ 1,044 | 🐛 0 | 🌐 C | 📅 2026-12-02 - A DIY aviation proximity awareness system that can be used in UAV projects.
 * [Retro ESP32](https://github.com/retro-esp32/RetroESP32) ⭐ 745 | 🐛 21 | 🌐 C | 📅 2024-07-31 - An extremely cool launcher for the Odroid Go (with the ESP32), which allows emulating several retro consoles.
 * [FreeTouchDeck](https://github.com/DustinWatts/FreeTouchDeck) ⭐ 721 | 🐛 0 | 🌐 C | 📅 2024-05-22 - Open source touch macropad and stream control deck with built-in web configurator.
-* [E-TKT](https://github.com/andreisperid/E-TKT) ⭐ 482 | 🐛 20 | 🌐 C++ | 📅 2023-05-04 - An ESP32 powered DIY label maker that mixes both old fashioned and contemporary technology.
+* [E-TKT](https://github.com/andreisperid/E-TKT) ⭐ 483 | 🐛 20 | 🌐 C++ | 📅 2023-05-04 - An ESP32 powered DIY label maker that mixes both old fashioned and contemporary technology.
 * [WirelessPrinting](https://github.com/probonopd/WirelessPrinting) ⭐ 387 | 🐛 32 | 🌐 C++ | 📅 2023-04-24 - Print wirelessly from Cura, PrusaSlicer or Slic3r to your 3D printer connected to an ESP module.
-* [SmartSpin2k](https://github.com/doudar/SmartSpin2k) ⭐ 293 | 🐛 30 | 🌐 C++ | 📅 2026-11-27 - Transform your spin bike into a smart trainer with automatic resistance knob control in fitness apps like Zwift.
+* [SmartSpin2k](https://github.com/doudar/SmartSpin2k) ⭐ 293 | 🐛 31 | 🌐 C++ | 📅 2026-11-27 - Transform your spin bike into a smart trainer with automatic resistance knob control in fitness apps like Zwift.
 * [WLED](https://kno.wled.ge/) - Control many types of RGB(W) LED strips with an ESP8266 or ESP32 over WiFi.
 
 ## Libraries
 
 * [Wasm3](https://github.com/wasm3/wasm3) ⭐ 8,103 | 🐛 22 | 🌐 C | 📅 2026-09-30 - A lightning fast WebAssembly interpreter designed for embedded devices, compatible with both ESP's.
-* [IRremoteESP8266](https://github.com/markszabo/IRremoteESP8266) ⭐ 3,683 | 🐛 115 | 🌐 C++ | 📅 2026-08-23 - Emit and receive IR signals in the ESP8266.
-* [ESPAudio](https://github.com/earlephilhower/ESP8266Audio) ⭐ 2,417 | 🐛 2 | 🌐 C | 📅 2026-11-16 - Library for playing a diverse range of audio formats in the ESP8266/ESP32.
+* [IRremoteESP8266](https://github.com/markszabo/IRremoteESP8266) ⭐ 3,685 | 🐛 115 | 🌐 C++ | 📅 2026-08-23 - Emit and receive IR signals in the ESP8266.
+* [ESPAudio](https://github.com/earlephilhower/ESP8266Audio) ⭐ 2,418 | 🐛 2 | 🌐 C | 📅 2026-11-16 - Library for playing a diverse range of audio formats in the ESP8266/ESP32.
 * [HomeSpan](https://github.com/HomeSpan/HomeSpan) ⭐ 2,236 | 🐛 14 | 🌐 C++ | 📅 2026-12-01 - A robust and extremely easy-to-use Arduino library for creating your own ESP32-based HomeKit devices.
 * [TinyGSM](https://github.com/vshymanskyy/TinyGSM) ⭐ 2,232 | 🐛 355 | 🌐 C++ | 📅 2026-11-14 - A quick and simple Arduino library for interaction with GSM modules which can also control the 8266 through AT commands.
 * [LedFx](https://github.com/LedFx/LedFx) ⭐ 2,114 | 🐛 101 | 🌐 Python | 📅 2026-11-30 - A library for using audio input to create realtime light shows. LedFx can control multiple devices and works great with cheap ESP8266 nodes.
 * [mJS](https://github.com/cesanta/mjs) ⭐ 2,071 | 🐛 195 | 🌐 C | 📅 2026-11-30 - A lightweight and restricted JS engine that is used by MongooseOS, compatible on the 32 and 8266.
-* [ESP32-audioI2S](https://github.com/schreibfaul1/ESP32-audioI2S) ⭐ 1,737 | 🐛 12 | 🌐 C++ | 📅 2026-12-01 - Plays mp3, m4a and wav files from SD card or stream via I2S interface.
-* [ESP-Dash](https://github.com/ayushsharma82/ESP-DASH) ⭐ 1,422 | 🐛 1 | 🌐 C++ | 📅 2026-12-01 - Beautiful and fast framework for creating remote dashboards in the 8266/32. No internet required.
+* [ESP32-audioI2S](https://github.com/schreibfaul1/ESP32-audioI2S) ⭐ 1,738 | 🐛 11 | 🌐 C++ | 📅 2026-12-02 - Plays mp3, m4a and wav files from SD card or stream via I2S interface.
+* [ESP-Dash](https://github.com/ayushsharma82/ESP-DASH) ⭐ 1,422 | 🐛 0 | 🌐 C++ | 📅 2026-12-02 - Beautiful and fast framework for creating remote dashboards in the 8266/32. No internet required.
 * [GUIslice](https://github.com/ImpulseAdventure/GUIslice) ⭐ 1,381 | 🐛 48 | 🌐 C | 📅 2026-07-14 - A drag and drop GUI framework for several devices and screen controllers. Compatible with 8266 and 32.
-* [Homie8266](https://github.com/marvinroger/homie-esp8266) ⭐ 1,374 | 🐛 88 | 🌐 HTML | 📅 2026-03-06 - Framework implementation of the Homie protocol for the 8266.
+* [Homie8266](https://github.com/marvinroger/homie-esp8266) ⭐ 1,375 | 🐛 88 | 🌐 HTML | 📅 2026-03-06 - Framework implementation of the Homie protocol for the 8266.
 * [ESP\_mqtt](https://github.com/tuanpmt/esp_mqtt) ⭐ 1,170 | 🐛 41 | 🌐 C | 📅 2020-12-22 - MQTT helper library for the ESP8266.
 * [ESP-HomeKit](https://github.com/maximkulkin/esp-homekit) ⭐ 1,170 | 🐛 33 | 🌐 C | 📅 2023-12-18 - Homekit implementation for 8266 on RTOS.
 * [ESPUI](https://github.com/s00500/ESPUI) ⭐ 1,133 | 🐛 27 | 🌐 C++ | 📅 2026-11-03 - A simply library for making interactive web interfaces for both ESP's.
 * [AsyncTCP](https://github.com/me-no-dev/ESPAsyncTCP) ⚠️ Archived - Asynchronous TCP Library for both the 8266 and the 32.
 * [MicroWebSrv2](https://github.com/jczic/MicroWebSrv2) ⭐ 721 | 🐛 55 | 🌐 Python | 📅 2025-08-18 - A very powerful MicroPython web server which can be used in the ESP32.
 * [TFTLibrary](https://github.com/loboris/ESP32_TFT_library) ⭐ 663 | 🐛 65 | 🌐 C | 📅 2024-06-19 - TFT compatibility for the ESP32.
-* [Free802.11](https://github.com/Jeija/esp32free80211) ⭐ 574 | 🐛 6 | 🌐 C | 📅 2022-01-24 - Library to emit arbitrary 802.11 signals with the ESP32.
 * [WiFiESP](https://github.com/bportaluri/WiFiEsp) ⭐ 574 | 🐛 134 | 🌐 C++ | 📅 2024-03-26 - Arduino library for Wifi management, client/server for 8266 board.
+* [Free802.11](https://github.com/Jeija/esp32free80211) ⭐ 573 | 🐛 6 | 🌐 C | 📅 2022-01-24 - Library to emit arbitrary 802.11 signals with the ESP32.
 * [painlessMesh](https://github.com/gmag11/painlessMesh) ⭐ 564 | 🐛 0 | 🌐 C++ | 📅 2019-08-29 - A library that takes care of the particulars of creating a simple mesh network using ESP8266 and ESP32 hardware.
 * [esphomelib](https://github.com/OttoWinter/esphomelib) ⚠️ Archived - Framework to integrate with HomeAssistant in the 8266.
 * [ESP8266Wifi](https://github.com/ekstrand/ESP8266wifi) ⭐ 465 | 🐛 41 | 🌐 C++ | 📅 2018-06-28 - Simple Arduino Wifi library for the 8266.
@@ -159,4 +159,4 @@ A curated list of awesome ESP8266/32 projects and code.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._

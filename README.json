@@ -15,11 +15,11 @@
             "id": 15337142,
             "language": "C",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T08:57:26Z",
-            "open_issues": 1609,
+            "last_commit": "2026-12-02T04:35:54Z",
+            "open_issues": 1610,
             "owner": "micropython",
             "repo": "micropython",
-            "stars": 22250,
+            "stars": 22252,
             "topics": [
               "embedded",
               "microcontroller",
@@ -42,10 +42,10 @@
             "language": "C",
             "license": "Apache-2.0",
             "last_commit": "2026-12-01T02:43:59Z",
-            "open_issues": 464,
+            "open_issues": 471,
             "owner": "RT-Thread",
             "repo": "rt-thread",
-            "stars": 12379,
+            "stars": 12382,
             "topics": [
               "aiot",
               "arm",
@@ -80,7 +80,7 @@
             "open_issues": 119,
             "owner": "nodemcu",
             "repo": "nodemcu-firmware",
-            "stars": 7963,
+            "stars": 7965,
             "topics": [
               "esp32",
               "esp8266",
@@ -238,11 +238,11 @@
             "id": 70127218,
             "language": "C++",
             "license": "LGPL-2.1",
-            "last_commit": "2026-12-01T02:41:21Z",
-            "open_issues": 80,
+            "last_commit": "2026-12-02T22:12:18Z",
+            "open_issues": 76,
             "owner": "espressif",
             "repo": "arduino-esp32",
-            "stars": 17838,
+            "stars": 17843,
             "topics": [
               "arduino",
               "esp-idf",
@@ -264,10 +264,10 @@
             "language": "C++",
             "license": "LGPL-2.1",
             "last_commit": "2026-11-18T23:01:29Z",
-            "open_issues": 410,
+            "open_issues": 412,
             "owner": "esp8266",
             "repo": "Arduino",
-            "stars": 16731,
+            "stars": 16732,
             "topics": []
           },
           "first_seen": "2026-08-28T14:17:41.515Z"
@@ -288,7 +288,7 @@
             "open_issues": 291,
             "owner": "platformio",
             "repo": "platformio-core",
-            "stars": 9647,
+            "stars": 9649,
             "topics": [
               "arduino",
               "arm",
@@ -330,7 +330,7 @@
             "open_issues": 20,
             "owner": "espressif",
             "repo": "esptool",
-            "stars": 6583,
+            "stars": 6584,
             "topics": []
           },
           "first_seen": "2026-08-28T14:17:41.515Z"
@@ -351,7 +351,7 @@
             "open_issues": 215,
             "owner": "ct-Open-Source",
             "repo": "tuya-convert",
-            "stars": 5106,
+            "stars": 5107,
             "topics": [
               "35c3",
               "esp8266",
@@ -425,7 +425,7 @@
             "open_issues": 38,
             "owner": "tasmota",
             "repo": "tasmotizer",
-            "stars": 1542,
+            "stars": 1541,
             "topics": [
               "backup-utility",
               "config-management",
@@ -453,7 +453,7 @@
             "open_issues": 36,
             "owner": "Nicholas3388",
             "repo": "LuaNode",
-            "stars": 1346,
+            "stars": 1345,
             "topics": [
               "lua",
               "script"
@@ -545,10 +545,10 @@
                 "language": "C++",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-30T14:55:49Z",
-                "open_issues": 45,
+                "open_issues": 46,
                 "owner": "1technophile",
                 "repo": "OpenMQTTGateway",
-                "stars": 4134,
+                "stars": 4135,
                 "topics": [
                   "arduino",
                   "arduino-uno",
@@ -646,7 +646,7 @@
                 "open_issues": 29,
                 "owner": "sieren",
                 "repo": "Homepoint",
-                "stars": 663,
+                "stars": 662,
                 "topics": [
                   "automation",
                   "esp-idf",
@@ -815,7 +815,7 @@
                 "open_issues": 99,
                 "owner": "SpacehuhnTech",
                 "repo": "esp8266_deauther",
-                "stars": 15145,
+                "stars": 15144,
                 "topics": [
                   "arduino",
                   "attack",
@@ -843,11 +843,11 @@
                 "id": 208325027,
                 "language": "C++",
                 "license": null,
-                "last_commit": "2026-12-01T15:29:07Z",
-                "open_issues": 204,
+                "last_commit": "2026-12-02T03:16:01Z",
+                "open_issues": 203,
                 "owner": "justcallmekoko",
                 "repo": "ESP32Marauder",
-                "stars": 13300,
+                "stars": 13316,
                 "topics": [
                   "arduino",
                   "beacon",
@@ -1076,7 +1076,7 @@
                 "open_issues": 19,
                 "owner": "cyberman54",
                 "repo": "ESP32-Paxcounter",
-                "stars": 2133,
+                "stars": 2134,
                 "topics": [
                   "arduino",
                   "bme680",
@@ -1125,7 +1125,7 @@
                 "open_issues": 80,
                 "owner": "sle118",
                 "repo": "squeezelite-esp32",
-                "stars": 2276,
+                "stars": 2278,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:17:41.515Z"
@@ -1370,7 +1370,7 @@
                 "open_issues": 7,
                 "owner": "DroneBridge",
                 "repo": "ESP32",
-                "stars": 1155,
+                "stars": 1157,
                 "topics": [
                   "ardupilot",
                   "communication-systems",
@@ -1407,11 +1407,11 @@
                 "id": 48141669,
                 "language": "C",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T14:07:11Z",
+                "last_commit": "2026-12-02T08:45:35Z",
                 "open_issues": 0,
                 "owner": "lyusupov",
                 "repo": "SoftRF",
-                "stars": 1043,
+                "stars": 1044,
                 "topics": [
                   "ads-b",
                   "aprs",
@@ -1515,7 +1515,7 @@
                 "open_issues": 20,
                 "owner": "andreisperid",
                 "repo": "E-TKT",
-                "stars": 482,
+                "stars": 483,
                 "topics": [
                   "3d-printing",
                   "adhesive",
@@ -1584,7 +1584,7 @@
                 "language": "C++",
                 "license": "GPL-2.0",
                 "last_commit": "2026-11-27T17:53:33Z",
-                "open_issues": 30,
+                "open_issues": 31,
                 "owner": "doudar",
                 "repo": "SmartSpin2k",
                 "stars": 293,
@@ -1675,7 +1675,7 @@
             "open_issues": 115,
             "owner": "crankyoldgit",
             "repo": "IRremoteESP8266",
-            "stars": 3683,
+            "stars": 3685,
             "topics": [
               "940nm",
               "airconditioners",
@@ -1715,7 +1715,7 @@
             "open_issues": 2,
             "owner": "earlephilhower",
             "repo": "ESP8266Audio",
-            "stars": 2417,
+            "stars": 2418,
             "topics": [
               "aac",
               "arduino",
@@ -1884,11 +1884,11 @@
             "id": 155110539,
             "language": "C++",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T19:01:20Z",
-            "open_issues": 12,
+            "last_commit": "2026-12-02T20:57:10Z",
+            "open_issues": 11,
             "owner": "schreibfaul1",
             "repo": "ESP32-audioI2S",
-            "stars": 1737,
+            "stars": 1738,
             "topics": [
               "aac",
               "cs4344",
@@ -1919,8 +1919,8 @@
             "id": 110254023,
             "language": "C++",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T14:52:00Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-02T04:45:11Z",
+            "open_issues": 0,
             "owner": "ayushsharma82",
             "repo": "ESP-DASH",
             "stars": 1422,
@@ -2004,7 +2004,7 @@
             "open_issues": 88,
             "owner": "homieiot",
             "repo": "homie-esp8266",
-            "stars": 1374,
+            "stars": 1375,
             "topics": [
               "arduino",
               "esp8266",
@@ -2202,33 +2202,6 @@
         },
         {
           "node_type": "item",
-          "title": "Free802.11",
-          "description": "Library to emit arbitrary 802.11 signals with the ESP32.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Send arbitrary IEEE 802.11 frames with Espressif's ESP32",
-            "homepage": null,
-            "id": 87645817,
-            "language": "C",
-            "license": null,
-            "last_commit": "2022-01-24T19:51:52Z",
-            "open_issues": 6,
-            "owner": "Jeija",
-            "repo": "esp32free80211",
-            "stars": 574,
-            "topics": [
-              "esp-idf",
-              "esp32",
-              "espressif",
-              "ieee-802-11",
-              "wifi"
-            ]
-          },
-          "first_seen": "2026-08-28T14:17:41.515Z"
-        },
-        {
-          "node_type": "item",
           "title": "WiFiESP",
           "description": "Arduino library for Wifi management, client/server for 8266 board.",
           "children": [],
@@ -2245,6 +2218,33 @@
             "repo": "WiFiEsp",
             "stars": 574,
             "topics": []
+          },
+          "first_seen": "2026-08-28T14:17:41.515Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Free802.11",
+          "description": "Library to emit arbitrary 802.11 signals with the ESP32.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Send arbitrary IEEE 802.11 frames with Espressif's ESP32",
+            "homepage": null,
+            "id": 87645817,
+            "language": "C",
+            "license": null,
+            "last_commit": "2022-01-24T19:51:52Z",
+            "open_issues": 6,
+            "owner": "Jeija",
+            "repo": "esp32free80211",
+            "stars": 573,
+            "topics": [
+              "esp-idf",
+              "esp32",
+              "espressif",
+              "ieee-802-11",
+              "wifi"
+            ]
           },
           "first_seen": "2026-08-28T14:17:41.515Z"
         },
@@ -2656,7 +2656,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T19:04:59.847Z",
+    "last_updated": "2026-12-03T00:18:25.149Z",
     "original_repository_info": {
       "archived": false,
       "description": "📶 A curated list of awesome ESP8266/32 projects and code",
